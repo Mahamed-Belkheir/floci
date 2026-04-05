@@ -29,8 +29,9 @@ class EventBridgeServiceTest {
                 new InMemoryStorage<>(),
                 new InMemoryStorage<>(),
                 new RegionResolver("us-east-1", "000000000000"),
-                null, null, null,
-                new ObjectMapper()
+                new ObjectMapper(),
+                null,
+                null
         );
     }
 

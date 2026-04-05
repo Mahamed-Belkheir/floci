@@ -10,6 +10,7 @@ data/
 .classpath
 .vscode/
 .DS_Store
+.kiro/
 
 CLAUDE.md
 .claude
