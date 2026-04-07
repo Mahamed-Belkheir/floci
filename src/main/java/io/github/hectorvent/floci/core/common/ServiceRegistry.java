@@ -52,6 +52,7 @@ public class ServiceRegistry {
             case "es" -> config.services().opensearch().enabled();
             case "ec2" -> config.services().ec2().enabled();
             case "ecs" -> config.services().ecs().enabled();
+            case "scheduler" -> config.services().scheduler().enabled();
             default -> true;
         };
     }
@@ -81,6 +82,7 @@ public class ServiceRegistry {
         if (config.services().acm().enabled()) enabled.add("acm");
         if (config.services().ses().enabled()) enabled.add("email");
         if (config.services().opensearch().enabled()) enabled.add("es");
+        if (config.services().scheduler().enabled()) enabled.add("scheduler");
         return enabled;
     }
 
@@ -114,6 +116,7 @@ public class ServiceRegistry {
         services.put("es", status(config.services().opensearch().enabled()));
         services.put("ec2", status(config.services().ec2().enabled()));
         services.put("ecs", status(config.services().ecs().enabled()));
+        services.put("scheduler", status(config.services().scheduler().enabled()));
         return services;
     }
 

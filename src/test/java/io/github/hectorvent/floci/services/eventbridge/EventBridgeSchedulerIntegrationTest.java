@@ -38,7 +38,7 @@ class EventBridgeSchedulerIntegrationTest {
         StorageBackend<String, List<Target>> targetStore = new InMemoryStorage<>();
 
         EventBridgeInvoker invoker = new EventBridgeInvoker(null, null, null, createConfig());
-        scheduler = new RuleScheduler(vertx, createConfig(), new ObjectMapper(), invoker);
+        scheduler = new RuleScheduler(vertx);
 
         eventBridgeService = new EventBridgeService(
                 busStore, ruleStore, targetStore,
